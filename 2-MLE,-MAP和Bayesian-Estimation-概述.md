@@ -1,5 +1,6 @@
-<script type="text/javascript"       src="http://cdn.mathjax.org/mathjax/latest/MathJax.js?config=TeX-AMS-MML_HTMLorMML"></script>
-       
+**[PDF文件链接]：https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.pdf**
+<br>**[md 文件链接]: https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.md**
+    
 # MLE, MAP和Bayesian Estimation 概述
 
 ***Created by*** &ensp;&ensp; **Qi Yang**
