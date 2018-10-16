@@ -6,3 +6,4 @@
 
 ## [学习讲义](./Lecture-Notes)
  * [概率的基本知识](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/01%E6%A6%82%E7%8E%87%E7%9A%84%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AF%86.pdf)
+ * [MLE,MAP,Bayesian Inference](https://github.com/HUST-IDC/ML-generative-model/wiki/2-MLE,-MAP%E5%92%8CBayesian-Estimation-%E6%A6%82%E8%BF%B0)
