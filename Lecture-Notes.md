@@ -5,4 +5,4 @@
 **[md文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.md)** 
 **[PDF文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.pdf)**
 
-### 3. 和文本处理相关的常用概率分布：   [讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/3文本处理相关的常用概率分布.pdf)
+### 3. 和文本处理相关的常用概率分布：   **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/3文本处理相关的常用概率分布.pdf)**
