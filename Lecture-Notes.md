@@ -4,3 +4,5 @@
 ### 2. MLE，MAP，Bayesian Interference 概述： **[讲义](https://github.com/HUST-IDC/ML-generative-model/wiki/2-MLE,-MAP%E5%92%8CBayesian-Estimation-%E6%A6%82%E8%BF%B0)**
 **[md文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.md)** 
 **[PDF文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.pdf)**
+
+### 3. 和文本处理相关的常用概率分布
