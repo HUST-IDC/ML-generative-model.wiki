@@ -1,8 +1,7 @@
 # Contact
 ### 1. 概率的基本知识:    **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/01%E6%A6%82%E7%8E%87%E7%9A%84%E5%9F%BA%E6%9C%AC%E7%9F%A5%E8%AF%86.pdf)**
 
-### 2. MLE，MAP，Bayesian Interference 概述： **[讲义](https://github.com/HUST-IDC/ML-generative-model/wiki/2-MLE,-MAP%E5%92%8CBayesian-Estimation-%E6%A6%82%E8%BF%B0)**
-**[md文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.md)** 
-**[PDF文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.pdf)**
+### 2. MLE，MAP，Bayesian Interference 概述： **[讲义](https://github.com/HUST-IDC/ML-generative-model/wiki/2-MLE,-MAP%E5%92%8CBayesian-Estimation-%E6%A6%82%E8%BF%B0)**   **[md文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.md)**   **[PDF文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/02.Bayes_MLE_MAP.pdf)**
 
 ### 3. 和文本处理相关的常用概率分布：   **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/3文本处理相关的常用概率分布.pdf)**
+### 4.贝叶斯网络： **[讲义](https://github.com/HUST-IDC/ML-generative-model/wiki/4-Bayesian-networks)**    **[pdf文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/04Bayesian%20networks.pdf)**
