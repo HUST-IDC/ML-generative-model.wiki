@@ -1,7 +1,9 @@
 
        
 # 贝叶斯网络
+### [pdf文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/3%E6%96%87%E6%9C%AC%E5%A4%84%E7%90%86%E7%9B%B8%E5%85%B3%E7%9A%84%E5%B8%B8%E7%94%A8%E6%A6%82%E7%8E%87%E5%88%86%E5%B8%83.pdf)
 >>作者： 彭宇琪
+ 
 ## 目录
 - 贝叶斯网络概念
 - 条件独立性
