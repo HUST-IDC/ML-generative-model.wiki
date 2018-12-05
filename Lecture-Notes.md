@@ -5,3 +5,4 @@
 
 ### 3. 和文本处理相关的常用概率分布：   **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/3文本处理相关的常用概率分布.pdf)**
 ### 4.贝叶斯网络： **[讲义](https://github.com/HUST-IDC/ML-generative-model/wiki/4-Bayesian-networks)**    **[pdf文件](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/04Bayesian%20networks.pdf)**
+### 5. EM 算法:  **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/05.EM%E7%AE%97%E6%B3%95.pdf)**
