@@ -9,3 +9,4 @@
  * [MLE,MAP,Bayesian Inference](https://github.com/HUST-IDC/ML-generative-model/wiki/2-MLE,-MAP%E5%92%8CBayesian-Estimation-%E6%A6%82%E8%BF%B0)
  * [和文本处理相关的常用概率分布](https://github.com/HUST-IDC/ML-generative-model/wiki/3.和文本处理相关的常用概率分布)
 *  [贝叶斯网络](https://github.com/HUST-IDC/ML-generative-model/wiki/4-Bayesian-networks)
+*  [EM算法](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/05.EM%E7%AE%97%E6%B3%95.pdf)
