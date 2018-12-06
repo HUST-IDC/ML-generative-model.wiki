@@ -10,3 +10,4 @@
  * [和文本处理相关的常用概率分布](https://github.com/HUST-IDC/ML-generative-model/wiki/3.和文本处理相关的常用概率分布)
 *  [贝叶斯网络](https://github.com/HUST-IDC/ML-generative-model/wiki/4-Bayesian-networks)
 *  [EM算法](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/05.EM%E7%AE%97%E6%B3%95.pdf)
+* [马尔科夫随机场、条件随机场 ](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/06MRF_to_CRf2.0.pdf)
