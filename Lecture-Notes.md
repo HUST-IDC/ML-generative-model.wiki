@@ -8,6 +8,7 @@
 ### 5. EM 算法:  **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/05.EM%E7%AE%97%E6%B3%95.pdf)**
 ### 6. 马尔科夫随机场、条件随机场 **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/06MRF_to_CRf2.0.pdf)**
 ### 7. 采样  **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/07%20Sampling.md)**  / **[MC](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/07%20lecture1-MC.pdf)**  / **[MCMC](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/07%20lecture2-MCMC.pdf)**
+### 7. 变分推断  **[讲义](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/08%E5%8F%98%E5%88%86%E6%8E%A8%E6%96%AD.pdf)**  
 
 
 
