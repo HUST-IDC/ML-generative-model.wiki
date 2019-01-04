@@ -12,3 +12,4 @@
 *  [EM算法](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/05.EM%E7%AE%97%E6%B3%95.pdf)
 * [马尔科夫随机场、条件随机场 ](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/06MRF_to_CRf2.0.pdf)
 * [采样](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/07%20Sampling.md)
+* [变分推断](https://github.com/HUST-IDC/ML-generative-model/blob/master/Lecture%20notes/08%E5%8F%98%E5%88%86%E6%8E%A8%E6%96%AD.pdf)
